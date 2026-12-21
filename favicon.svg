@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="오늘의 한국어">
+  <title>오늘의 한국어</title>
+  <rect width="64" height="64" rx="15" fill="#244f40"/>
+  <g fill="none" stroke="#dcece1" stroke-width="6">
+    <circle cx="32" cy="23.5" r="10.5"/>
+    <path d="M32 50V40"/>
+    <path d="M13 50h38"/>
+  </g>
+</svg>
